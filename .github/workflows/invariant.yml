@@ -1,0 +1,9 @@
+name: invariant
+on: [pull_request]
+permissions: { contents: read, pull-requests: write, security-events: write }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Volkiaa/invariant@24f3ecb7b636ee083c87d768c2510bad398f39b9
