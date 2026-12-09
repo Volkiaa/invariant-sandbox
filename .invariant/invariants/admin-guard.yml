@@ -1,0 +1,14 @@
+{
+  "id": "admin-guard",
+  "kind": "guard",
+  "language": "js",
+  "description": "Admin endpoints must check the admin role.",
+  "scope": [
+    "src/routes/admin.js"
+  ],
+  "severity": "block",
+  "guard": {
+    "framework": "express",
+    "guard": "requireAdmin"
+  }
+}
