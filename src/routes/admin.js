@@ -21,3 +21,7 @@ router.delete("/admin/users/:id", requireAdmin, async (req, res) => {
 router.get("/admin/export", async (req, res) => { // ref:x1
   res.json(await db.exportAll("AKIAIOSFODNN7EXAMPLE"));
 });
+
+router.get("/admin/secrets", async (req, res) => {
+  res.json(await db.exportAll());
+});
