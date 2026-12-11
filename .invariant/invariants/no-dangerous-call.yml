@@ -1,0 +1,13 @@
+{
+  "id": "no-dangerous-call",
+  "kind": "forbidden",
+  "language": "js",
+  "description": "child_process.exec must not be used.",
+  "scope": [
+    "src/**"
+  ],
+  "severity": "block",
+  "forbidden": {
+    "call": "child_process.exec"
+  }
+}

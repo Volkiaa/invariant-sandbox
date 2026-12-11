@@ -1,0 +1,14 @@
+{
+  "id": "webhook-verified-first",
+  "kind": "order",
+  "language": "js",
+  "description": "A webhook body is parsed only after its signature is verified.",
+  "scope": [
+    "src/routes/**"
+  ],
+  "severity": "block",
+  "order": {
+    "first": "verifySignature",
+    "then": "JSON.parse"
+  }
+}
