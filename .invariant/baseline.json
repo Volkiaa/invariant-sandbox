@@ -1,1 +1,29 @@
-{"version":1,"entries":[]}
+{
+  "version": 1,
+  "entries": [
+    {
+      "invariant": "admin-guard",
+      "file": "src/routes/admin.js",
+      "line": 21,
+      "fingerprint": "sha256:b550e5778b75d884e0772140400b361a3ac55e25e1d72f7da0fb510ce3c51939"
+    },
+    {
+      "invariant": "no-dangerous-call",
+      "file": "src/lib/report.js",
+      "line": 4,
+      "fingerprint": "sha256:9b0e600ac72460dccbccbc5b14d95e24361f0d6a1d5436f92c1a273e5a76e0dc"
+    },
+    {
+      "invariant": "no-email-in-logs",
+      "file": "src/routes/users.js",
+      "line": 15,
+      "fingerprint": "sha256:597f3b0a045b95fa3efe59fe2ad7b79f78e9a103518c1f4c8b82b259310855b8"
+    },
+    {
+      "invariant": "webhook-verified-first",
+      "file": "src/routes/webhooks.js",
+      "line": 15,
+      "fingerprint": "sha256:058750f5417f2623f9fd435eb5b5725ad71f7d0adf376e688c3644540b5f2be8"
+    }
+  ]
+}
