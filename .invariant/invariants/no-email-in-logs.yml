@@ -1,0 +1,18 @@
+{
+  "id": "no-email-in-logs",
+  "kind": "flow",
+  "language": "js",
+  "description": "User email addresses are PII and must never reach the logs.",
+  "scope": [
+    "src/routes/**"
+  ],
+  "severity": "block",
+  "flow": {
+    "sources": [
+      "email"
+    ],
+    "sinks": [
+      "log"
+    ]
+  }
+}
